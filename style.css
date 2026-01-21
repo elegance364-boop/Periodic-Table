@@ -1,0 +1,338 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c2bdbd;
+    color: #000000;
+    text-align: center;
+    padding: 20px;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    right: 50%;
+    top: 20px;
+    transform: scale(1.5) translateX(-20%) translateY(20px);
+}
+
+.atom-info {
+    position: relative;
+}
+
+
+* {
+    margin: 0;
+}
+#element-table {
+    display: grid;
+    grid-template-columns: repeat(1, 100px); /* 18 colonnes pour le tableau périodique */
+    gap: 5px; /* espace entre les cases */
+}
+
+.global {
+    display: flex;
+    flex-direction: row;
+}
+
+.atom-info {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    background-color: #000000;
+    height: 100vh;
+}
+
+.periodic-table {
+    display: flex;
+    position: relative;
+    flex: 3;
+    background-color: rgb(0, 0, 0);
+    height: 100vh;
+}
+
+
+.all {
+    position: absolute;
+    background-color: white;
+    top: 50px;
+    bottom: 50px;
+    left: 30px;
+    right: 30px;
+    overflow-y: auto;
+    overflow-y: auto;
+    border-radius: 3px;
+}
+
+.a {
+    width: 100%;
+    transform: translate(10px, 10px);
+}
+
+.table1,
+.table2,
+.table3,
+.table4,
+.table5,
+.table6,
+.table7,
+.table8,
+.table9,
+.table10,
+.table11,
+.table12,
+.table13,
+.table14,
+.table15,
+.table16,
+.table17,
+.table18
+ {
+    height: 80px;
+    width: 80px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.table19,
+.table20 {
+    margin-right: 10px;
+    height: 80px;
+    width: 80px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.Non-métal {
+    background-color: rgb(140, 237, 140);
+}
+
+.Alcalin {
+    background-color: rgb(234, 206, 93);
+}
+
+.Alcalino-terreux {
+    background-color: rgb(241, 241, 101);
+}
+
+.Métal-de-transition {
+    background-color: rgb(250, 197, 183);
+}
+
+.Métalloïde {
+    background-color: rgb(158, 229, 212);
+}
+
+.Métal-pauvre {
+    background-color: rgb(172, 223, 236);
+}
+
+.Gaz-noble {
+    background-color: rgb(229, 189, 229);
+}
+
+.Actinoïde {
+    background-color: rgb(245, 204, 218);
+}
+
+.Lanthanoïde {
+    background-color: rgb(232, 209, 156);
+}
+
+.NA {
+   background-color: rgb(238, 238, 238);
+}
+
+
+
+.first-column {
+    position: absolute;
+}
+
+.second-column {
+    position: absolute;
+    top: 90px;
+    left: 90px;
+}
+
+.third-column {
+    position: absolute;
+    left: 180px;
+    top: 270px;
+}
+
+.fourth-column {
+    position: absolute;
+    left: 270px;
+    top: 270px;
+}
+
+.fifth-column {
+    position: absolute;
+    left: 360px;
+    top: 270px;
+}
+
+.sixth-column {
+    position: absolute;
+    left: 450px;
+    top: 270px;
+}
+
+.seventh-column {
+    position: absolute;
+    left: 540px;
+    top: 270px;
+}
+
+.eighth-column {
+    position: absolute;
+    left: 630px;
+    top: 270px;
+}
+
+.ninth-column {
+    position: absolute;
+    left: 720px;
+    top: 270px;
+}
+.tenth-column {
+    position: absolute;
+    left: 810px;
+    top: 270px;
+}
+
+.eleventh-column {
+    position: absolute;
+    left: 900px;
+    top: 270px;
+}
+
+.twelfth-column {
+    position: absolute;
+    left: 990px;
+    top: 270px;
+}
+
+.thirteenth-column {
+    position: absolute;
+    left: 1080px;
+    top: 90px;
+}
+
+.fourteenth-column {
+    position: absolute;
+    left: 1170px;
+    top: 90px;
+}
+
+.fifteenth-column {
+    position: absolute;
+    left: 1260px;
+    top: 90px;
+}
+
+.sixteenth-column {
+    position: absolute;
+    left: 1350px;
+    top: 90px;
+}
+
+.seventeenth-column {
+    position: absolute;
+    left: 1440px;
+    top: 90px;
+}
+
+.eighteenth-column {
+    position: absolute;
+    left: 1530px;
+    top: 0px;
+}
+
+.twentieth-column {
+    position: absolute;
+    display: flex;
+    top: 770px;
+    left: 270px;
+}
+
+.nineteenth-column {
+    position: absolute;
+    display: flex;
+    top: 680px;
+    left: 270px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.number {
+    text-align: left;
+    transform: translate(5px, 2px);
+    font-size: 13px;
+}
+
+.symbol {
+    text-align: left;
+    font-weight: bold;
+    transform: translateX(5px);
+    font-size: 22px;
+}
+
+.name {
+    text-align: left;
+    font-size: 12px;
+    transform: translateX(5px);
+}
+
+.mass {
+    text-align: left;
+    font-size: 13px;
+    transform: translateX(5px);
+}
+
+
+/* La scrollbar elle-même */
+.all::-webkit-scrollbar {
+    width: 12px;         /* largeur pour verticale */
+    height: 12px;        /* hauteur pour horizontale */
+}
+
+/* Le “pouce” que l’on déplace */
+.all::-webkit-scrollbar-thumb {
+    background-color: #c9bfbf; /* couleur du scroll */
+    border-radius: 6px;        /* coins arrondis */
+    border: 3px solid #ffffff; /* marge autour pour effet “espacé” */
+}
+
+/* Le rail sur lequel se déplace le pouce */
+.all::-webkit-scrollbar-track {
+    background-color: #ffffff; /* couleur de fond du rail */
+    border-radius: 6px;
+}
+
+
+.elements {
+    transition: all 0.2s         ;
+}
+.elements:hover {
+    filter: brightness(90%);
+}
